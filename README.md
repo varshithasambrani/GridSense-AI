@@ -1,11 +1,11 @@
 # ⚡ GridSense AI
 ### Intelligent Energy Anomaly Detection System
 
-GridSense AI is an end-to-end machine learning project that analyzes household electricity consumption patterns and detects unusual energy usage readings using an unsupervised learning algorithm.
+GridSense AI is an end-to-end Machine Learning project that analyzes household electricity consumption patterns and detects unusual energy usage readings using the Isolation Forest algorithm.
 
 ## 🎯 Project Objective
 
-To develop an intelligent energy monitoring system that analyzes historical electricity consumption data and automatically identifies unusual consumption patterns using machine learning.
+To develop an intelligent energy monitoring system that identifies unusual electricity consumption patterns from historical household energy data using unsupervised machine learning.
 
 ## 🚀 Key Features
 
@@ -22,22 +22,18 @@ To develop an intelligent energy monitoring system that analyzes historical elec
 
 ## 🧠 Machine Learning Approach
 
-**Algorithm: Isolation Forest**
+**Algorithm:** Isolation Forest
 
 Isolation Forest is an unsupervised machine learning algorithm used to identify unusual observations in a dataset.
 
-GridSense AI uses this algorithm to flag electricity readings that differ from learned consumption patterns.
-
 **Model Configuration:**
-- Algorithm: Isolation Forest
 - Number of estimators: 100
 - Contamination: 0.01
 - Random state: 42
 
 ## 📊 Dataset Information
 
-**Dataset:** Individual Household Electric Power Consumption
-
+**Dataset:** Individual Household Electric Power Consumption  
 **Source:** UCI Machine Learning Repository
 
 - Original readings: 2,075,259
@@ -63,6 +59,7 @@ GridSense AI uses this algorithm to flag electricity readings that differ from l
 - Pandas
 - NumPy
 - Matplotlib
+- Seaborn
 - Scikit-learn
 - Streamlit
 - Joblib
@@ -75,7 +72,7 @@ GridSense AI uses this algorithm to flag electricity readings that differ from l
 4. Feature engineering
 5. Model training using Isolation Forest
 6. Anomaly detection
-7. Model result analysis
+7. Model evaluation
 8. Interactive dashboard development
 
 ## 📁 Project Structure
@@ -88,7 +85,8 @@ GridSense-AI/
 │
 ├── data/
 │   ├── energy_consumption.png
-│   └── anomaly_comparison.png
+│   ├── anomaly_comparison.png
+│   └── dashboard_overview.pdf
 │
 ├── models/
 │   └── isolation_forest.pkl
@@ -107,37 +105,37 @@ GridSense-AI/
 
 ## ⚙️ Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/varshithasambrani/GridSense-AI.git
 cd GridSense-AI
 ```
 
-### 2. Create and activate virtual environment
+### 2. Create and Activate Virtual Environment
 
-Windows:
+**Windows PowerShell:**
 
-```bash
+```powershell
 python -m venv venv
-venv\Scripts\activate
+.\venv\Scripts\Activate.ps1
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Download the dataset
+### 4. Download the Dataset
 
 Download the Individual Household Electric Power Consumption dataset from the UCI Machine Learning Repository.
 
-Place the downloaded file named `household_power_consumption.txt` inside the `data/` folder.
+Place `household_power_consumption.txt` inside the `data/` folder.
 
-### 5. Generate the project data
+### 5. Generate Project Data
 
-Run the following scripts in order from the project root directory:
+Run these scripts in order from the project root directory:
 
 ```bash
 python notebooks/01_data_exploration.py
@@ -147,18 +145,18 @@ python notebooks/04_anomaly_detection.py
 python notebooks/05_model_evaluation.py
 ```
 
-These scripts generate the cleaned dataset, engineered features and anomaly results required by the dashboard.
-
-### 6. Launch the dashboard
+### 6. Launch the Dashboard
 
 ```bash
 streamlit run app/dashboard.py
 ```
 
-Open the local URL displayed in the terminal to explore the dashboard.
+Open the local URL displayed in the terminal to explore the interactive dashboard.
+
 ### 7. Dashboard Report
 
 [View GridSense AI Dashboard PDF](data/dashboard_overview.pdf)
+
 ## 🔮 Future Improvements
 
 - Real-time electricity consumption monitoring
@@ -170,11 +168,10 @@ Open the local URL displayed in the terminal to explore the dashboard.
 
 ## 👩‍💻 Developed By
 
-**Varshitha Sri Priya Sambrani**
-
+**Varshitha Sri Priya Sambrani**  
 B.Sc. Artificial Intelligence Student
 
-GitHub: https://github.com/varshithasambrani
+**GitHub:** [varshithasambrani](https://github.com/varshithasambrani)
 
 ---
 

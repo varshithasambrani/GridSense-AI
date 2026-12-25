@@ -156,7 +156,9 @@ streamlit run app/dashboard.py
 ```
 
 Open the local URL displayed in the terminal to explore the dashboard.
+### 7. Dashboard Report
 
+[View GridSense AI Dashboard PDF](data/dashboard_overview.pdf)
 ## 🔮 Future Improvements
 
 - Real-time electricity consumption monitoring
